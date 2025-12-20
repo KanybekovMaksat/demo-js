@@ -17,7 +17,7 @@ export const quizQuestions = [
     id: 3,
     question: 'Какая гора самая высокая в Кыргызстане?',
     options: ['Пик Победы', 'Пик Ленин', 'Пик Каракол'],
-    correct: 1,
+    correct: 0,
     description: 'Пик Победы — самая высокая точка страны, 7439 м.'
   },
   {

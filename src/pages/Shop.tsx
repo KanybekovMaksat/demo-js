@@ -96,10 +96,10 @@ const Shop = () => {
       <div className="flex justify-between items-center mb-8">
         <div>
           <h1 className="text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-2">
-            Магазин курсов
+            Онлайн Магазин бытовой техники
           </h1>
           <p className="text-xl text-gray-600">
-            Добавляй курсы в корзину и изучай программирование
+            Добавляй в корзину бытовую технику и оформляй заказ
           </p>
         </div>
 
